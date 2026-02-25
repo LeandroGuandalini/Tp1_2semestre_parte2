@@ -1,0 +1,26 @@
+﻿@page
+@model a2.Pages.AddEventModel
+
+<h2>Cadastro de Evento</h2>
+
+<form method="post">
+    <label>Título:</label><br />
+    <input asp-for="NovoEvento.Titulo" /><br /><br />
+
+    <label>Data:</label><br />
+    <input asp-for="NovoEvento.Data" type="date" /><br /><br />
+
+    <label>Local:</label><br />
+    <input asp-for="NovoEvento.Local" /><br /><br />
+
+    <button type="submit">Cadastrar Evento</button>
+</form>
+
+@if (Model.Enviado)
+{
+    <hr />
+    <h3>Evento cadastrado!</h3>
+    <p>Título: @Model.NovoEvento.Titulo</p>
+    <p>Data: @Model.NovoEvento.Data.ToShortDateString()</p>
+    <p>Local: @Model.NovoEvento.Local</p>
+}

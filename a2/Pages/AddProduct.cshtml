@@ -1,0 +1,16 @@
+﻿@page
+@model AddProductModel
+
+<h2>Adicionar Produto</h2>
+
+<form method="post">
+    Nome: <input type="text" asp-for="Nome" /><br />
+    Preço: <input type="number" asp-for="Preco" /><br />
+    <button type="submit">Salvar</button>
+</form>
+
+@if (Model.Enviado)
+{
+    <p>Produto cadastrado:</p>
+    <p>@Model.Nome - R$ @Model.Preco</p>
+}

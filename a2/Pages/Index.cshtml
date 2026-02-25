@@ -1,0 +1,21 @@
+﻿@page
+@model IndexModel
+
+<h2>Lista de Produtos</h2>
+
+<ul>
+    @foreach (var p in Model.Produtos)
+    {
+        <li>@p.Nome - R$ @p.Preco</li>
+    }
+</ul>
+
+<a href="/AddProduct">Adicionar produto</a>
+
+<a href="/AddProduct">
+    <button>Adicionar Produto</button>
+</a>
+
+<a asp-page="/AddEvent">
+    <button>Cadastrar Evento</button>
+</a>
